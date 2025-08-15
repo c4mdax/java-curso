@@ -1,2 +1,4 @@
-# java-curso
-Repositorio para ejercicios 
+Repositorio para ejercicios  
+Curso Java, Global Hitss
+
+Luis Angel Moreno Delgado
